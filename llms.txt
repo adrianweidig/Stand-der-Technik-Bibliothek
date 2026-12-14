@@ -1,0 +1,19 @@
+# Stand der Technik — BSI-Bibliothek im OSCAL-Format
+
+> Persönlicher Fork der Stand-der-Technik-Bibliothek von BSI-Bund. Maschinenlesbare Sicherheitsvorgaben, Datenmodelle und Dokumentation im OSCAL-Format.
+
+Personal fork of the BSI library of machine-readable security material. Consult the upstream publisher for authoritative releases and current versions.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/Stand-der-Technik-Bibliothek/main/README.md)
+- [Einführung in OSCAL](https://raw.githubusercontent.com/adrianweidig/Stand-der-Technik-Bibliothek/main/documentation/OSCAL.md)
+- [Datenmodell](https://github.com/adrianweidig/Stand-der-Technik-Bibliothek/tree/main/documentation/datamodel)
+- [Kontrollen](https://github.com/adrianweidig/Stand-der-Technik-Bibliothek/tree/main/control_layer)
+- [Umsetzung](https://github.com/adrianweidig/Stand-der-Technik-Bibliothek/tree/main/implementation_layer)
+- [Bewertung](https://github.com/adrianweidig/Stand-der-Technik-Bibliothek/tree/main/assessment_layer)
+
+## Projekthinweise
+
+- [Upstream · BSI-Bund/Stand-der-Technik-Bibliothek](https://github.com/BSI-Bund/Stand-der-Technik-Bibliothek)
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/Stand-der-Technik-Bibliothek/main/LICENSE)
